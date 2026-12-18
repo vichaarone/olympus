@@ -1,0 +1,14 @@
+# Local Ren'Py output and player state
+/game/saves/
+/game/cache/
+*.rpyc
+__pycache__/
+*.pyc
+/log.txt
+/traceback.txt
+/errors.txt
+.DS_Store
+.openai/
+.env
+.env.*
+
